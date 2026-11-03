@@ -1393,7 +1393,7 @@ MultiContentEntryPixmapAlphaTest(pos = (10, 17), size = (100, 40), png = 2, flag
         <widget source="Title" render="Label" position="40,15" size="820,60" halign="left" font="Regular;46" foregroundColor="button" backgroundColor="bgbutton" transparent="1"/>
         <ePixmap pixmap="MX_Slim-Line_NP/menu/1300.png" position="0,0" size="1302,782" zPosition="-1" alphatest="off"/>
         <ePixmap pixmap="MX_Slim-Line_NP/menu/swapp.png" position="920,165" size="300,300" zPosition="-1" alphatest="on"/>
-        <widget name="lab1" position="20,100" size="810,35" font="Regular;28" foregroundColor="button" backgroundColor="bgbutton" valign="center" transparent="1"/>
+        <widget name="lab1" position="20,100" size="810,135" font="Regular;28" foregroundColor="button" backgroundColor="bgbutton" valign="center" transparent="1"/>
         <ePixmap pixmap="MX_Slim-Line_NP/buttons/red48x48.png" position="30,710" size="48,48" alphatest="blend"/>
         <ePixmap pixmap="MX_Slim-Line_NP/buttons/green48x48.png" position="300,710" size="48,48" alphatest="blend"/>
         <ePixmap pixmap="MX_Slim-Line_NP/buttons/yellow48x48.png" position="570,710" size="48,48" alphatest="blend"/>
